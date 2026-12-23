@@ -233,7 +233,7 @@ SentinelAI is a training project using fictional infrastructure assets, security
 
 ## Developer
 
-**[Rawan Alshammari](https://github.com/AlshammariRawan)**
+**[Rawan Alshammari | روان الـشـمـري](https://github.com/AlshammariRawan)**
 
 Building AI Agent Systems Program | بناء أنظمة وكلاء الذكاء الاصطناعي
 
