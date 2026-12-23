@@ -9,7 +9,7 @@
 
 `Python` · `LangGraph` · `Hybrid RAG` · `Pydantic` · `Gradio`
 
-**Developed by [AlshammariRawan](https://github.com/AlshammariRawan)**
+**Developed by [Rawan Alshammari](https://github.com/AlshammariRawan)**
 
 </div>
 
